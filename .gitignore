@@ -1,0 +1,11 @@
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Compiled class files
+*.class
+out/
+
+# MySQL connector jar (download separately)
+*.jar
